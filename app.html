@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eras Quiz | The Taylor Era</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: #31223a;
+      background: #eadcf1;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 5%;
+      background: #fff;
+      font-family: Arial, sans-serif;
+    }
+    header a { color: #5d4568; text-decoration: none; font-weight: bold; }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 40px;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 15px 40px rgba(69, 43, 78, 0.15);
+    }
+    h1 { color: #704b7d; margin-top: 0; }
+    .question {
+      margin: 28px 0;
+      padding: 18px;
+      border: 1px solid #dfcfe5;
+      border-radius: 12px;
+    }
+    .question p { font-weight: bold; }
+    label {
+      display: block;
+      margin: 10px 0;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #f7f2f8;
+      cursor: pointer;
+    }
+    input { margin-right: 8px; }
+    .answer {
+      display: none;
+      margin-top: 10px;
+      padding: 10px;
+      color: #fff;
+      background: #8b6997;
+      border-radius: 8px;
+    }
+    input.correct:checked ~ .answer.correct-answer,
+    input.wrong:checked ~ .answer.wrong-answer {
+      display: block;
+    }
+    .reset {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 18px;
+      color: #fff;
+      background: #704b7d;
+      border-radius: 8px;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">THE TAYLOR ERA</a>
+    <a href="scratch.html">Back to scratch page</a>
+  </header>
+
+  <main>
+    <p><strong>MINI QUIZ / 3 QUESTIONS</strong></p>
+    <h1>Which era matches the clue?</h1>
+
+    <form>
+      <div class="question">
+        <p>1. Which album introduced a snowy, cabin-inspired visual world?</p>
+        <label>
+          <input type="radio" name="q1" class="wrong">
+          1989
+          <span class="answer wrong-answer">Not quite — try Folklore or Evermore.</span>
+        </label>
+        <label>
+          <input type="radio" name="q1" class="correct">
+          Folklore
+          <span class="answer correct-answer">Correct! Its muted woods and cabin imagery helped define the era.</span>
+        </label>
+      </div>
+
+      <div class="question">
+        <p>2. Which album is known for its bright, synth-pop sound?</p>
+        <label>
+          <input type="radio" name="q2" class="correct">
+          1989
+          <span class="answer correct-answer">Correct! 1989 made the full transition into polished pop.</span>
+        </label>
+        <label>
+          <input type="radio" name="q2" class="wrong">
+          Red
+          <span class="answer wrong-answer">Red has pop and country influences, but 1989 is the clearest synth-pop answer.</span>
+        </label>
+      </div>
+
+      <div class="question">
+        <p>3. Which era uses red, black, and a fall-leaf palette?</p>
+        <label>
+          <input type="radio" name="q3" class="wrong">
+          Reputation
+          <span class="answer wrong-answer">Reputation is strongly associated with black, snakes, and metallic textures.</span>
+        </label>
+        <label>
+          <input type="radio" name="q3" class="correct">
+          Red
+          <span class="answer correct-answer">Correct! Red is built around warm fall-inspired imagery.</span>
+        </label>
+      </div>
+      <a class="reset" href="app.html">Reset quiz</a>
+    </form>
+  </main>
+</body>
+</html>
